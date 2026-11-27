@@ -1,0 +1,8 @@
+{
+  "name": "Remix Cyber Enquête - Mails Frauduleux",
+  "description": "Jeu d\u0027enquête interactif et guide pédagogique de sensibilisation au phishing pour seniors - Atelier Christophe",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
